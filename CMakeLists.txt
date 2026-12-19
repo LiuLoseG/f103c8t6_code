@@ -50,10 +50,13 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     User/BSP/bsp_pwm/bsp_pwm.cpp
     User/BSP/bsp_dwt/bsp_dwt.cpp
     User/BSP/bsp_mcu/bsp_mcu.cpp
+    User/BSP/bsp_can/bsp_can.cpp
 
     User/Driver/direct_motor/drv_servo_motor/drv_servo_motor.cpp
     # User/Driver/direct_motor/drv_a4950_drive/drv_a4950_drive.cpp
     User/Driver/direct_motor/drv_a4950_drive_new/drv_a4950_drive_new.cpp
+
+    User/Driver/brush_motor/drv_dm_motor/dm_motor.cpp
 
     User/Driver/algorithm/crc/crc8_crc16/crc8_crc16.cpp
     User/Driver/algorithm/crc/crc16/crc16.cpp
@@ -83,10 +86,13 @@ target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
     User/BSP/bsp_pwm
     User/BSP/bsp_dwt
     User/BSP/bsp_mcu
+    User/BSP/bsp_can
 
     User/Driver/direct_motor/drv_servo_motor
     # User/Driver/direct_motor/drv_a4950_drive
     User/Driver/direct_motor/drv_a4950_drive_new
+
+    User/Driver/brush_motor/drv_dm_motor
 
     User/Driver/algorithm/crc/crc8_crc16
     User/Driver/algorithm/crc/crc16
